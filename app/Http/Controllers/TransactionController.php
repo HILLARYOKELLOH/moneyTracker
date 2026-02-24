@@ -1,5 +1,5 @@
 <?php
-
+// TransactionController: handles adding transactions to wallets
 namespace App\Http\Controllers;
 
 use App\Models\Transaction;
