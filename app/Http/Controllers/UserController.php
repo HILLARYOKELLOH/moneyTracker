@@ -1,4 +1,5 @@
 <?php
+// UserController: handles user creation and profile retrieval
 
 namespace App\Http\Controllers;
 
