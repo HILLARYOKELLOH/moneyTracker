@@ -1,4 +1,5 @@
 <?php
+// WalletController: handles wallet creation and retrieval
 
 namespace App\Http\Controllers;
 
